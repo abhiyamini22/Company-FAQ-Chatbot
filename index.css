@@ -1,0 +1,178 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: 'Inter', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+
+  --color-chart-1: hsl(var(--chart-1));
+  --color-chart-2: hsl(var(--chart-2));
+  --color-chart-3: hsl(var(--chart-3));
+  --color-chart-4: hsl(var(--chart-4));
+  --color-chart-5: hsl(var(--chart-5));
+
+  --color-sidebar: hsl(var(--sidebar));
+  --color-sidebar-foreground: hsl(var(--sidebar-foreground));
+  --color-sidebar-primary: hsl(var(--sidebar-primary));
+  --color-sidebar-primary-foreground: hsl(var(--sidebar-primary-foreground));
+  --color-sidebar-accent: hsl(var(--sidebar-accent));
+  --color-sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground));
+  --color-sidebar-border: hsl(var(--sidebar-border));
+  --color-sidebar-ring: hsl(var(--sidebar-ring));
+}
+
+/* LIGHT MODE - Clean, tech-focused */
+:root {
+  --background: 220 30% 98%; /* Very light cool gray */
+  --foreground: 230 40% 15%; /* Deep navy */
+
+  --card: 0 0% 100%;
+  --card-foreground: 230 40% 15%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 230 40% 15%;
+
+  --primary: 245 85% 60%; /* #4361ee - Royal Blue */
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 260 85% 35%; /* #3a0ca3 - Deep Purple */
+  --secondary-foreground: 0 0% 100%;
+
+  --muted: 220 20% 94%;
+  --muted-foreground: 220 10% 45%;
+
+  --accent: 190 85% 62%; /* #4cc9f0 - Cyan */
+  --accent-foreground: 230 40% 15%;
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+
+  --border: 220 20% 90%;
+  --input: 220 20% 90%;
+  --ring: 245 85% 60%;
+
+  --radius: 0.75rem;
+
+  --chart-1: 245 85% 60%;
+  --chart-2: 260 85% 35%;
+  --chart-3: 190 85% 62%;
+  --chart-4: 320 85% 60%;
+  --chart-5: 280 85% 60%;
+
+  --sidebar: 0 0% 100%;
+  --sidebar-foreground: 240 5.3% 26.1%;
+  --sidebar-primary: 240 5.9% 10%;
+  --sidebar-primary-foreground: 0 0% 98%;
+  --sidebar-accent: 240 4.8% 95.9%;
+  --sidebar-accent-foreground: 240 5.9% 10%;
+  --sidebar-border: 220 13% 91%;
+  --sidebar-ring: 217.2 91.2% 59.8%;
+}
+
+/* DARK MODE - Neon, futuristic */
+.dark {
+  --background: 230 40% 10%; /* Dark Navy */
+  --foreground: 220 20% 98%;
+
+  --card: 230 35% 14%;
+  --card-foreground: 220 20% 98%;
+
+  --popover: 230 35% 14%;
+  --popover-foreground: 220 20% 98%;
+
+  --primary: 245 85% 65%;
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 260 85% 50%;
+  --secondary-foreground: 0 0% 100%;
+
+  --muted: 230 30% 20%;
+  --muted-foreground: 220 10% 70%;
+
+  --accent: 190 85% 62%;
+  --accent-foreground: 230 40% 10%;
+
+  --destructive: 0 62% 30%;
+  --destructive-foreground: 0 0% 98%;
+
+  --border: 230 30% 20%;
+  --input: 230 30% 20%;
+  --ring: 245 85% 65%;
+
+  --chart-1: 245 85% 65%;
+  --chart-2: 260 85% 50%;
+  --chart-3: 190 85% 62%;
+  --chart-4: 320 85% 60%;
+  --chart-5: 280 85% 60%;
+
+  --sidebar: 240 5.9% 10%;
+  --sidebar-foreground: 240 4.8% 95.9%;
+  --sidebar-primary: 224.3 76.3% 48%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 240 3.7% 15.9%;
+  --sidebar-accent-foreground: 240 4.8% 95.9%;
+  --sidebar-border: 240 3.7% 15.9%;
+  --sidebar-ring: 217.2 91.2% 59.8%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/10 dark:bg-black/20 backdrop-blur-lg border border-white/20 dark:border-white/10;
+  }
+  .glass-card {
+    @apply bg-white/50 dark:bg-white/5 backdrop-blur-md border border-white/20 shadow-lg;
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-linear-to-r from-primary via-purple-500 to-accent;
+  }
+  .text-gradient-blue {
+    @apply bg-clip-text text-transparent bg-linear-to-r from-blue-600 to-indigo-600 dark:from-blue-400 dark:to-indigo-400;
+  }
+}

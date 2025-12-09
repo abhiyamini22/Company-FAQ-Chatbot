@@ -1,0 +1,9 @@
+Implement user authentication and chatbot integration for the HR assistant website
+
+Integrates user authentication with login, registration, and logout functionality. Enhances the chatbot to use the authenticated user's context for personalized responses and establishes API endpoints for chat, user data, and analytics, along with seeding initial FAQ data.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: a5d21e19-0b76-44a1-b83d-892eaf1a4f1c
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: e02e18d2-3f72-4b72-8512-af1f4e660ede
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/d86cb0b3-3c2e-4998-90a7-198d5949d696/a5d21e19-0b76-44a1-b83d-892eaf1a4f1c/JSokHlL
